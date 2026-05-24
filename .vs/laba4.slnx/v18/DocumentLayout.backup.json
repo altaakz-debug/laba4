@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\laba4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2F673D21-D1B9-48A3-ACEB-7836A81333F9}|laba4.vcxproj|C:\\Users\\User\\source\\repos\\laba4\\HashTable.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2F673D21-D1B9-48A3-ACEB-7836A81333F9}|laba4.vcxproj|solutionrelative:HashTable.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F673D21-D1B9-48A3-ACEB-7836A81333F9}|laba4.vcxproj|C:\\Users\\User\\source\\repos\\laba4\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2F673D21-D1B9-48A3-ACEB-7836A81333F9}|laba4.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HashTable.hpp",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\laba4\\HashTable.hpp",
+              "RelativeDocumentMoniker": "HashTable.hpp",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\laba4\\HashTable.hpp",
+              "RelativeToolTip": "HashTable.hpp",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAowHEAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-24T14:48:01.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\laba4\\main.cpp",
+              "RelativeDocumentMoniker": "main.cpp",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\laba4\\main.cpp",
+              "RelativeToolTip": "main.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAowCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-24T14:47:40.096Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
